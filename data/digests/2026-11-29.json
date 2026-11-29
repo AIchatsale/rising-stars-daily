@@ -1,0 +1,486 @@
+{
+  "date": "2026-11-29",
+  "source": "live",
+  "mode": "delta",
+  "phrase": "过去 24 小时",
+  "previousDate": "2026-11-28",
+  "recommended": [
+    {
+      "fullName": "alesha-pro/llm.asm",
+      "reason": "星标增量为 837（34.9%）。涉及 ai、llm。若客户正在找可落地的工具，可以把 alesha-pro/llm.asm 放进候选，先核对协议、最近提交和维护者是否还在回应问题。",
+      "signals": [
+        "增速陡",
+        "ai / llm",
+        "MIT"
+      ],
+      "category": "工具",
+      "url": "https://github.com/alesha-pro/llm.asm",
+      "stars": 3237,
+      "delta": 837,
+      "growthPercent": 34.875
+    },
+    {
+      "fullName": "stablyai/orca",
+      "reason": "星标增量为 1156（0.8%）。涉及 saas。若客户正在找可落地的应用，可以把 stablyai/orca 放进候选，先核对协议、最近提交和维护者是否还在回应问题。",
+      "signals": [
+        "saas",
+        "MIT"
+      ],
+      "category": "应用",
+      "url": "https://github.com/stablyai/orca",
+      "stars": 144151,
+      "delta": 1156,
+      "growthPercent": 0.8084198748207979
+    },
+    {
+      "fullName": "NVIDIA/auto-ontology",
+      "reason": "星标增量为 1152（7.2%）。涉及 llm。若客户正在找可落地的框架，可以把 NVIDIA/auto-ontology 放进候选，先核对协议、最近提交和维护者是否还在回应问题。",
+      "signals": [
+        "llm",
+        "Apache-2.0"
+      ],
+      "category": "框架",
+      "url": "https://github.com/NVIDIA/auto-ontology",
+      "stars": 17172,
+      "delta": 1152,
+      "growthPercent": 7.191011235955057
+    }
+  ],
+  "items": [
+    {
+      "rank": 1,
+      "fullName": "elementalsouls/Claude-BugHunter",
+      "url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+      "language": "Python",
+      "topics": [],
+      "stars": 27682,
+      "delta": 1167,
+      "growthPercent": 4.401282293041675,
+      "deltaSource": "snapshot",
+      "createdAt": "2026-05-05T11:22:32Z",
+      "category": "工具",
+      "summary": "Claude-BugHunter：A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerab",
+      "opportunity": "星标增量为 1167（4.4%）。若客户正在找可落地的工具，可以把 elementalsouls/Claude-BugHunter 放进候选，先核对协议、最近提交和维护者是否还在回应问题。"
+    },
+    {
+      "rank": 2,
+      "fullName": "stablyai/orca",
+      "url": "https://github.com/stablyai/orca",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "language": "TypeScript",
+      "topics": [
+        "saas"
+      ],
+      "stars": 144151,
+      "delta": 1156,
+      "growthPercent": 0.8084198748207979,
+      "deltaSource": "snapshot",
+      "createdAt": "2026-03-17T03:28:57Z",
+      "category": "应用",
+      "summary": "orca：Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "opportunity": "星标增量为 1156（0.8%）。涉及 saas。若客户正在找可落地的应用，可以把 stablyai/orca 放进候选，先核对协议、最近提交和维护者是否还在回应问题。"
+    },
+    {
+      "rank": 3,
+      "fullName": "NVIDIA/auto-ontology",
+      "url": "https://github.com/NVIDIA/auto-ontology",
+      "description": "Auto Ontology is a Python framework for building semantic, graph-based reasoning layers over data. It enables deterministic query generation, better context retrieval, and more explainable AI for LLM and agent workflows.",
+      "language": "Python",
+      "topics": [
+        "llm"
+      ],
+      "stars": 17172,
+      "delta": 1152,
+      "growthPercent": 7.191011235955057,
+      "deltaSource": "snapshot",
+      "createdAt": "2026-04-27T21:45:56Z",
+      "category": "框架",
+      "summary": "auto-ontology：Auto Ontology is a Python framework for building semantic, graph-based reasoning layers over data. It enables deterministic query generation, better context retrieval",
+      "opportunity": "星标增量为 1152（7.2%）。涉及 llm。若客户正在找可落地的框架，可以把 NVIDIA/auto-ontology 放进候选，先核对协议、最近提交和维护者是否还在回应问题。"
+    },
+    {
+      "rank": 4,
+      "fullName": "morluto/rea",
+      "url": "https://github.com/morluto/rea",
+      "description": "Reverse engineer anything with agents, from app behavior down to native binaries.",
+      "language": "TypeScript",
+      "topics": [
+        "ai",
+        "llm"
+      ],
+      "stars": 482553,
+      "delta": 1062,
+      "growthPercent": 0.22056487037140882,
+      "deltaSource": "snapshot",
+      "createdAt": "2026-04-14T00:51:32Z",
+      "category": "插件",
+      "summary": "rea：Reverse engineer anything with agents, from app behavior down to native binaries.",
+      "opportunity": "星标增量为 1062（0.2%）。涉及 ai、llm。若客户正在找可落地的插件，可以把 morluto/rea 放进候选，先核对协议、最近提交和维护者是否还在回应问题。"
+    },
+    {
+      "rank": 5,
+      "fullName": "togg53192-cmd/jailbreaks",
+      "url": "https://github.com/togg53192-cmd/jailbreaks",
+      "description": "LIST OF ALL MY JAILBREAKS",
+      "language": null,
+      "topics": [],
+      "stars": 23362,
+      "delta": 921,
+      "growthPercent": 4.104095182924112,
+      "deltaSource": "snapshot",
+      "createdAt": "2026-06-18T18:21:25Z",
+      "category": "工具",
+      "summary": "jailbreaks：LIST OF ALL MY JAILBREAKS",
+      "opportunity": "星标增量为 921（4.1%）。若客户正在找可落地的工具，可以把 togg53192-cmd/jailbreaks 放进候选，先核对协议、最近提交和维护者是否还在回应问题。"
+    },
+    {
+      "rank": 6,
+      "fullName": "Leaf82770/windows-mica-backdrop-customizer",
+      "url": "https://github.com/Leaf82770/windows-mica-backdrop-customizer",
+      "description": "Free Windows 11 desktop app to customize Mica, Acrylic, and system backdrop effects for Win32 applications.",
+      "language": "C#",
+      "topics": [],
+      "stars": 1800,
+      "delta": 837,
+      "growthPercent": 86.91588785046729,
+      "deltaSource": "snapshot",
+      "createdAt": "2026-11-27T15:24:42Z",
+      "category": "应用",
+      "summary": "windows-mica-backdrop-customizer：Free Windows 11 desktop app to customize Mica, Acrylic, and system backdrop effects for Win32 applications.",
+      "opportunity": "星标增量为 837（86.9%）。若客户正在找可落地的应用，可以把 Leaf82770/windows-mica-backdrop-customizer 放进候选，先核对协议、最近提交和维护者是否还在回应问题。"
+    },
+    {
+      "rank": 7,
+      "fullName": "alesha-pro/llm.asm",
+      "url": "https://github.com/alesha-pro/llm.asm",
+      "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
+      "language": "Assembly",
+      "topics": [
+        "ai",
+        "llm"
+      ],
+      "stars": 3237,
+      "delta": 837,
+      "growthPercent": 34.875,
+      "deltaSource": "snapshot",
+      "createdAt": "2026-11-25T07:28:51Z",
+      "category": "工具",
+      "summary": "llm.asm：Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zer",
+      "opportunity": "星标增量为 837（34.9%）。涉及 ai、llm。若客户正在找可落地的工具，可以把 alesha-pro/llm.asm 放进候选，先核对协议、最近提交和维护者是否还在回应问题。"
+    },
+    {
+      "rank": 8,
+      "fullName": "quartzdev666/windows-pdf-editor",
+      "url": "https://github.com/quartzdev666/windows-pdf-editor",
+      "description": "Free open-source Windows PDF editor to merge, split, rotate, crop, reorder and organize PDF pages with a visual interface.",
+      "language": "Python",
+      "topics": [],
+      "stars": 1773,
+      "delta": 808,
+      "growthPercent": 83.73056994818653,
+      "deltaSource": "snapshot",
+      "createdAt": "2026-11-27T15:09:07Z",
+      "category": "工具",
+      "summary": "windows-pdf-editor：Free open-source Windows PDF editor to merge, split, rotate, crop, reorder and organize PDF pages with a visual interface.",
+      "opportunity": "星标增量为 808（83.7%）。若客户正在找可落地的工具，可以把 quartzdev666/windows-pdf-editor 放进候选，先核对协议、最近提交和维护者是否还在回应问题。"
+    },
+    {
+      "rank": 9,
+      "fullName": "pingdotgg/t3code",
+      "url": "https://github.com/pingdotgg/t3code",
+      "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+      "language": "TypeScript",
+      "topics": [
+        "ai"
+      ],
+      "stars": 83248,
+      "delta": 786,
+      "growthPercent": 0.9531663069049987,
+      "deltaSource": "snapshot",
+      "createdAt": "2026-02-08T23:46:22Z",
+      "category": "工具",
+      "summary": "t3code：The best way to control Claude Code, Codex and more from any computer or phone",
+      "opportunity": "星标增量为 786（1.0%）。涉及 ai。若客户正在找可落地的工具，可以把 pingdotgg/t3code 放进候选，先核对协议、最近提交和维护者是否还在回应问题。"
+    },
+    {
+      "rank": 10,
+      "fullName": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "language": "Shell",
+      "topics": [
+        "ai",
+        "llm"
+      ],
+      "stars": 329343,
+      "delta": 770,
+      "growthPercent": 0.23434670529836596,
+      "deltaSource": "snapshot",
+      "createdAt": "2025-10-09T19:45:18Z",
+      "category": "框架",
+      "summary": "superpowers：An agentic skills framework & software development methodology that works.",
+      "opportunity": "星标增量为 770（0.2%）。涉及 ai、llm。若客户正在找可落地的框架，可以把 obra/superpowers 放进候选，先核对协议、最近提交和维护者是否还在回应问题。"
+    },
+    {
+      "rank": 11,
+      "fullName": "Codelab781/windows-clipboard-sync-manager",
+      "url": "https://github.com/Codelab781/windows-clipboard-sync-manager",
+      "description": "Free open-source clipboard manager for Windows with cross-device sync, clipboard history, and text, image & file sharing.",
+      "language": "C#",
+      "topics": [],
+      "stars": 1725,
+      "delta": 767,
+      "growthPercent": 80.06263048016702,
+      "deltaSource": "snapshot",
+      "createdAt": "2026-11-27T15:29:52Z",
+      "category": "应用",
+      "summary": "windows-clipboard-sync-manager：Free open-source clipboard manager for Windows with cross-device sync, clipboard history, and text, image & file sharing.",
+      "opportunity": "星标增量为 767（80.1%）。若客户正在找可落地的应用，可以把 Codelab781/windows-clipboard-sync-manager 放进候选，先核对协议、最近提交和维护者是否还在回应问题。"
+    },
+    {
+      "rank": 12,
+      "fullName": "mjmirza/app-store-compliance",
+      "url": "https://github.com/mjmirza/app-store-compliance",
+      "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
+      "language": "Shell",
+      "topics": [
+        "llm"
+      ],
+      "stars": 8815,
+      "delta": 707,
+      "growthPercent": 8.719782930439072,
+      "deltaSource": "snapshot",
+      "createdAt": "2026-06-06T11:29:45Z",
+      "category": "应用",
+      "summary": "app-store-compliance：Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest an",
+      "opportunity": "星标增量为 707（8.7%）。涉及 llm。若客户正在找可落地的应用，可以把 mjmirza/app-store-compliance 放进候选，先核对协议、最近提交和维护者是否还在回应问题。"
+    },
+    {
+      "rank": 13,
+      "fullName": "hollow-445/windows-keyboard-manager",
+      "url": "https://github.com/hollow-445/windows-keyboard-manager",
+      "description": "Free open-source keyboard remapping software for Windows with custom layouts, programmable keys, layers and tap-hold actions.",
+      "language": "Haskell",
+      "topics": [],
+      "stars": 1665,
+      "delta": 688,
+      "growthPercent": 70.41965199590582,
+      "deltaSource": "snapshot",
+      "createdAt": "2026-11-27T15:16:16Z",
+      "category": "应用",
+      "summary": "windows-keyboard-manager：Free open-source keyboard remapping software for Windows with custom layouts, programmable keys, layers and tap-hold actions.",
+      "opportunity": "星标增量为 688（70.4%）。若客户正在找可落地的应用，可以把 hollow-445/windows-keyboard-manager 放进候选，先核对协议、最近提交和维护者是否还在回应问题。"
+    },
+    {
+      "rank": 14,
+      "fullName": "DietrichGebert/ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "language": "JavaScript",
+      "topics": [
+        "llm"
+      ],
+      "stars": 201004,
+      "delta": 658,
+      "growthPercent": 0.328431812963573,
+      "deltaSource": "snapshot",
+      "createdAt": "2026-06-12T00:52:37Z",
+      "category": "插件",
+      "summary": "ponytail：Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "opportunity": "星标增量为 658（0.3%）。涉及 llm。若客户正在找可落地的插件，可以把 DietrichGebert/ponytail 放进候选，先核对协议、最近提交和维护者是否还在回应问题。"
+    },
+    {
+      "rank": 15,
+      "fullName": "Quill400/windows-image-viewer",
+      "url": "https://github.com/Quill400/windows-image-viewer",
+      "description": "Fast, free Windows image viewer with photo browsing, editing, folder management, and optional video playback.",
+      "language": "C++",
+      "topics": [],
+      "stars": 1620,
+      "delta": 651,
+      "growthPercent": 67.18266253869969,
+      "deltaSource": "snapshot",
+      "createdAt": "2026-11-27T15:36:56Z",
+      "category": "应用",
+      "summary": "windows-image-viewer：Fast, free Windows image viewer with photo browsing, editing, folder management, and optional video playback.",
+      "opportunity": "星标增量为 651（67.2%）。若客户正在找可落地的应用，可以把 Quill400/windows-image-viewer 放进候选，先核对协议、最近提交和维护者是否还在回应问题。"
+    },
+    {
+      "rank": 16,
+      "fullName": "firecrawl/firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "description": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
+      "language": "TypeScript",
+      "topics": [
+        "ai",
+        "llm"
+      ],
+      "stars": 212506,
+      "delta": 622,
+      "growthPercent": 0.29355685186233976,
+      "deltaSource": "snapshot",
+      "createdAt": "2024-04-15T21:02:29Z",
+      "category": "工具",
+      "summary": "firecrawl：Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
+      "opportunity": "星标增量为 622（0.3%）。涉及 ai、llm。若客户正在找可落地的工具，可以把 firecrawl/firecrawl 放进候选，先核对协议、最近提交和维护者是否还在回应问题。"
+    },
+    {
+      "rank": 17,
+      "fullName": "nexu-io/opengame",
+      "url": "https://github.com/nexu-io/opengame",
+      "description": "The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more.",
+      "language": "TypeScript",
+      "topics": [
+        "llm",
+        "games"
+      ],
+      "stars": 3138,
+      "delta": 613,
+      "growthPercent": 24.277227722772277,
+      "deltaSource": "snapshot",
+      "createdAt": "2026-11-25T10:35:45Z",
+      "category": "插件",
+      "summary": "opengame：The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI g",
+      "opportunity": "星标增量为 613（24.3%）。涉及 llm、games。若客户正在找可落地的插件，可以把 nexu-io/opengame 放进候选，先核对协议、最近提交和维护者是否还在回应问题。"
+    },
+    {
+      "rank": 18,
+      "fullName": "XiaoYouChR/Ghost-Downloader-3",
+      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
+      "description": "The only downloader you need. 下载器的集大成者。",
+      "language": "Python",
+      "topics": [],
+      "stars": 20706,
+      "delta": 591,
+      "growthPercent": 2.938105891126025,
+      "deltaSource": "snapshot",
+      "createdAt": "2023-08-16T04:23:44Z",
+      "category": "应用",
+      "summary": "Ghost-Downloader-3：The only downloader you need. 下载器的集大成者。",
+      "opportunity": "星标增量为 591（2.9%）。若客户正在找可落地的应用，可以把 XiaoYouChR/Ghost-Downloader-3 放进候选，先核对协议、最近提交和维护者是否还在回应问题。"
+    },
+    {
+      "rank": 19,
+      "fullName": "affaan-m/ECC",
+      "url": "https://github.com/affaan-m/ECC",
+      "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "language": "JavaScript",
+      "topics": [
+        "llm"
+      ],
+      "stars": 312640,
+      "delta": 582,
+      "growthPercent": 0.18650379096193656,
+      "deltaSource": "snapshot",
+      "createdAt": "2026-01-18T00:51:51Z",
+      "category": "研究",
+      "summary": "ECC：The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "opportunity": "星标增量为 582（0.2%）。涉及 llm。若客户正在找可落地的研究，可以把 affaan-m/ECC 放进候选，先核对协议、最近提交和维护者是否还在回应问题。"
+    },
+    {
+      "rank": 20,
+      "fullName": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "topics": [
+        "llm"
+      ],
+      "stars": 335021,
+      "delta": 582,
+      "growthPercent": 0.17402276648357398,
+      "deltaSource": "snapshot",
+      "createdAt": "2026-02-03T11:15:53Z",
+      "category": "工具",
+      "summary": "skills：Skills for Real Engineers. Straight from my .agents directory.",
+      "opportunity": "星标增量为 582（0.2%）。涉及 llm。若客户正在找可落地的工具，可以把 mattpocock/skills 放进候选，先核对协议、最近提交和维护者是否还在回应问题。"
+    },
+    {
+      "rank": 21,
+      "fullName": "HKUDS/CLI-Anything",
+      "url": "https://github.com/HKUDS/CLI-Anything",
+      "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+      "language": "Python",
+      "topics": [
+        "llm"
+      ],
+      "stars": 67739,
+      "delta": 580,
+      "growthPercent": 0.8636221504191546,
+      "deltaSource": "snapshot",
+      "createdAt": "2026-03-08T13:52:57Z",
+      "category": "工具",
+      "summary": "CLI-Anything：\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+      "opportunity": "星标增量为 580（0.9%）。涉及 llm。若客户正在找可落地的工具，可以把 HKUDS/CLI-Anything 放进候选，先核对协议、最近提交和维护者是否还在回应问题。"
+    },
+    {
+      "rank": 22,
+      "fullName": "mist-8659/windows-mouse-keyboard-sharing-kvm",
+      "url": "https://github.com/mist-8659/windows-mouse-keyboard-sharing-kvm",
+      "description": "Free open-source KVM software to share one keyboard and mouse across multiple Windows, macOS and Linux computers.",
+      "language": "C++",
+      "topics": [],
+      "stars": 1551,
+      "delta": 566,
+      "growthPercent": 57.46192893401015,
+      "deltaSource": "snapshot",
+      "createdAt": "2026-11-27T15:27:54Z",
+      "category": "应用",
+      "summary": "windows-mouse-keyboard-sharing-kvm：Free open-source KVM software to share one keyboard and mouse across multiple Windows, macOS and Linux computers.",
+      "opportunity": "星标增量为 566（57.5%）。若客户正在找可落地的应用，可以把 mist-8659/windows-mouse-keyboard-sharing-kvm 放进候选，先核对协议、最近提交和维护者是否还在回应问题。"
+    },
+    {
+      "rank": 23,
+      "fullName": "riveran0226/windows-explorer-blur-mica",
+      "url": "https://github.com/riveran0226/windows-explorer-blur-mica",
+      "description": "Free Windows 10 & 11 Explorer customization tool for Acrylic, Mica, transparency and background blur effects.",
+      "language": "C++",
+      "topics": [],
+      "stars": 1559,
+      "delta": 565,
+      "growthPercent": 56.841046277665995,
+      "deltaSource": "snapshot",
+      "createdAt": "2026-11-27T15:22:34Z",
+      "category": "工具",
+      "summary": "windows-explorer-blur-mica：Free Windows 10 & 11 Explorer customization tool for Acrylic, Mica, transparency and background blur effects.",
+      "opportunity": "星标增量为 565（56.8%）。若客户正在找可落地的工具，可以把 riveran0226/windows-explorer-blur-mica 放进候选，先核对协议、最近提交和维护者是否还在回应问题。"
+    },
+    {
+      "rank": 24,
+      "fullName": "zhouxiaoka/autoclip",
+      "url": "https://github.com/zhouxiaoka/autoclip",
+      "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+      "language": "Python",
+      "topics": [
+        "saas"
+      ],
+      "stars": 18317,
+      "delta": 546,
+      "growthPercent": 3.0724213606437454,
+      "deltaSource": "snapshot",
+      "createdAt": "2025-07-08T04:51:15Z",
+      "category": "应用",
+      "summary": "autoclip：AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小",
+      "opportunity": "星标增量为 546（3.1%）。涉及 saas。若客户正在找可落地的应用，可以把 zhouxiaoka/autoclip 放进候选，先核对协议、最近提交和维护者是否还在回应问题。"
+    },
+    {
+      "rank": 25,
+      "fullName": "multica-ai/andrej-karpathy-skills",
+      "url": "https://github.com/multica-ai/andrej-karpathy-skills",
+      "description": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.",
+      "language": null,
+      "topics": [
+        "llm"
+      ],
+      "stars": 236886,
+      "delta": 520,
+      "growthPercent": 0.21999780002199976,
+      "deltaSource": "snapshot",
+      "createdAt": "2026-01-27T03:53:13Z",
+      "category": "工具",
+      "summary": "andrej-karpathy-skills：A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.",
+      "opportunity": "星标增量为 520（0.2%）。涉及 llm。若客户正在找可落地的工具，可以把 multica-ai/andrej-karpathy-skills 放进候选，先核对协议、最近提交和维护者是否还在回应问题。"
+    }
+  ]
+}
