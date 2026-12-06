@@ -1,0 +1,485 @@
+{
+  "date": "2026-12-06",
+  "source": "live",
+  "mode": "delta",
+  "phrase": "过去 24 小时",
+  "previousDate": "2026-12-05",
+  "recommended": [
+    {
+      "fullName": "gamingwithhomie/larp",
+      "reason": "星标增量为 3286。若客户正在找可落地的工具，可以把 gamingwithhomie/larp 放进候选，先核对协议、最近提交和维护者是否还在回应问题。",
+      "signals": [
+        "新仓库",
+        "GPL-3.0"
+      ],
+      "category": "工具",
+      "url": "https://github.com/gamingwithhomie/larp",
+      "stars": 3286,
+      "delta": 3286,
+      "growthPercent": null
+    },
+    {
+      "fullName": "wrong-nebula/forma",
+      "reason": "星标增量为 2100（25.3%）。涉及 llm。若客户正在找可落地的工具，可以把 wrong-nebula/forma 放进候选，先核对协议、最近提交和维护者是否还在回应问题。",
+      "signals": [
+        "增速陡",
+        "llm",
+        "GPL-3.0"
+      ],
+      "category": "工具",
+      "url": "https://github.com/wrong-nebula/forma",
+      "stars": 10390,
+      "delta": 2100,
+      "growthPercent": 25.331724969843183
+    },
+    {
+      "fullName": "stablyai/orca",
+      "reason": "星标增量为 1803（1.1%）。涉及 saas。若客户正在找可落地的应用，可以把 stablyai/orca 放进候选，先核对协议、最近提交和维护者是否还在回应问题。",
+      "signals": [
+        "saas",
+        "MIT"
+      ],
+      "category": "应用",
+      "url": "https://github.com/stablyai/orca",
+      "stars": 158931,
+      "delta": 1803,
+      "growthPercent": 1.1474721246372384
+    }
+  ],
+  "items": [
+    {
+      "rank": 1,
+      "fullName": "gamingwithhomie/larp",
+      "url": "https://github.com/gamingwithhomie/larp",
+      "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
+      "language": "HLSL",
+      "topics": [],
+      "stars": 3286,
+      "delta": 3286,
+      "growthPercent": null,
+      "deltaSource": "created-window",
+      "createdAt": "2026-12-05T11:09:19Z",
+      "category": "工具",
+      "summary": "larp：larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
+      "opportunity": "星标增量为 3286。若客户正在找可落地的工具，可以把 gamingwithhomie/larp 放进候选，先核对协议、最近提交和维护者是否还在回应问题。"
+    },
+    {
+      "rank": 2,
+      "fullName": "wrong-nebula/forma",
+      "url": "https://github.com/wrong-nebula/forma",
+      "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+      "language": "Rust",
+      "topics": [
+        "llm"
+      ],
+      "stars": 10390,
+      "delta": 2100,
+      "growthPercent": 25.331724969843183,
+      "deltaSource": "snapshot",
+      "createdAt": "2026-12-02T18:09:07Z",
+      "category": "工具",
+      "summary": "forma：A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+      "opportunity": "星标增量为 2100（25.3%）。涉及 llm。若客户正在找可落地的工具，可以把 wrong-nebula/forma 放进候选，先核对协议、最近提交和维护者是否还在回应问题。"
+    },
+    {
+      "rank": 3,
+      "fullName": "stablyai/orca",
+      "url": "https://github.com/stablyai/orca",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "language": "TypeScript",
+      "topics": [
+        "saas"
+      ],
+      "stars": 158931,
+      "delta": 1803,
+      "growthPercent": 1.1474721246372384,
+      "deltaSource": "snapshot",
+      "createdAt": "2026-03-17T03:28:57Z",
+      "category": "应用",
+      "summary": "orca：Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "opportunity": "星标增量为 1803（1.1%）。涉及 saas。若客户正在找可落地的应用，可以把 stablyai/orca 放进候选，先核对协议、最近提交和维护者是否还在回应问题。"
+    },
+    {
+      "rank": 4,
+      "fullName": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui",
+      "description": "The Open Standard for Generative UI",
+      "language": "TypeScript",
+      "topics": [
+        "ai",
+        "llm"
+      ],
+      "stars": 18555,
+      "delta": 1032,
+      "growthPercent": 5.889402499571991,
+      "deltaSource": "snapshot",
+      "createdAt": "2024-12-02T10:40:06Z",
+      "category": "工具",
+      "summary": "openui：The Open Standard for Generative UI",
+      "opportunity": "星标增量为 1032（5.9%）。涉及 ai、llm。若客户正在找可落地的工具，可以把 thesysdev/openui 放进候选，先核对协议、最近提交和维护者是否还在回应问题。"
+    },
+    {
+      "rank": 5,
+      "fullName": "morluto/rea",
+      "url": "https://github.com/morluto/rea",
+      "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+      "language": "TypeScript",
+      "topics": [
+        "ai"
+      ],
+      "stars": 490786,
+      "delta": 904,
+      "growthPercent": 0.184534234774905,
+      "deltaSource": "snapshot",
+      "createdAt": "2026-04-14T00:51:32Z",
+      "category": "插件",
+      "summary": "rea：Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+      "opportunity": "星标增量为 904（0.2%）。涉及 ai。若客户正在找可落地的插件，可以把 morluto/rea 放进候选，先核对协议、最近提交和维护者是否还在回应问题。"
+    },
+    {
+      "rank": 6,
+      "fullName": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "topics": [
+        "llm"
+      ],
+      "stars": 340765,
+      "delta": 893,
+      "growthPercent": 0.2627459749552773,
+      "deltaSource": "snapshot",
+      "createdAt": "2026-02-03T11:15:53Z",
+      "category": "工具",
+      "summary": "skills：Skills for Real Engineers. Straight from my .agents directory.",
+      "opportunity": "星标增量为 893（0.3%）。涉及 llm。若客户正在找可落地的工具，可以把 mattpocock/skills 放进候选，先核对协议、最近提交和维护者是否还在回应问题。"
+    },
+    {
+      "rank": 7,
+      "fullName": "pingdotgg/t3code",
+      "url": "https://github.com/pingdotgg/t3code",
+      "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+      "language": "TypeScript",
+      "topics": [
+        "ai"
+      ],
+      "stars": 90546,
+      "delta": 770,
+      "growthPercent": 0.8576902512921049,
+      "deltaSource": "snapshot",
+      "createdAt": "2026-02-08T23:46:22Z",
+      "category": "工具",
+      "summary": "t3code：The best way to control Claude Code, Codex and more from any computer or phone",
+      "opportunity": "星标增量为 770（0.9%）。涉及 ai。若客户正在找可落地的工具，可以把 pingdotgg/t3code 放进候选，先核对协议、最近提交和维护者是否还在回应问题。"
+    },
+    {
+      "rank": 8,
+      "fullName": "Alishahryar1/free-claude-code",
+      "url": "https://github.com/Alishahryar1/free-claude-code",
+      "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+      "language": "Python",
+      "topics": [],
+      "stars": 77544,
+      "delta": 734,
+      "growthPercent": 0.9556047389662804,
+      "deltaSource": "snapshot",
+      "createdAt": "2026-01-28T19:02:30Z",
+      "category": "应用",
+      "summary": "free-claude-code：Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now ",
+      "opportunity": "星标增量为 734（1.0%）。若客户正在找可落地的应用，可以把 Alishahryar1/free-claude-code 放进候选，先核对协议、最近提交和维护者是否还在回应问题。"
+    },
+    {
+      "rank": 9,
+      "fullName": "rinbayconra1977/mit-institute-free-ai-api",
+      "url": "https://github.com/rinbayconra1977/mit-institute-free-ai-api",
+      "description": "Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Claude, GPT, GLM) via one OpenAI-compatible endpoint. Free forever.",
+      "language": null,
+      "topics": [
+        "ai",
+        "llm"
+      ],
+      "stars": 1233,
+      "delta": 724,
+      "growthPercent": 142.23968565815323,
+      "deltaSource": "snapshot",
+      "createdAt": "2026-12-04T15:01:52Z",
+      "category": "工具",
+      "summary": "mit-institute-free-ai-api：Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Claude, GPT, GLM) via one OpenAI-compatible endpoint. Free forever.",
+      "opportunity": "星标增量为 724（142.2%）。涉及 ai、llm。若客户正在找可落地的工具，可以把 rinbayconra1977/mit-institute-free-ai-api 放进候选，先核对协议、最近提交和维护者是否还在回应问题。"
+    },
+    {
+      "rank": 10,
+      "fullName": "okimesem1983/blender-ai-mcp-addon",
+      "url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
+      "description": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration.",
+      "language": null,
+      "topics": [
+        "llm"
+      ],
+      "stars": 1215,
+      "delta": 711,
+      "growthPercent": 141.07142857142858,
+      "deltaSource": "snapshot",
+      "createdAt": "2026-12-04T15:18:15Z",
+      "category": "插件",
+      "summary": "blender-ai-mcp-addon：AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI ",
+      "opportunity": "星标增量为 711（141.1%）。涉及 llm。若客户正在找可落地的插件，可以把 okimesem1983/blender-ai-mcp-addon 放进候选，先核对协议、最近提交和维护者是否还在回应问题。"
+    },
+    {
+      "rank": 11,
+      "fullName": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "language": "Python",
+      "topics": [],
+      "stars": 159604,
+      "delta": 681,
+      "growthPercent": 0.4285094039251713,
+      "deltaSource": "snapshot",
+      "createdAt": "2025-11-30T11:36:31Z",
+      "category": "应用",
+      "summary": "ui-ux-pro-max-skill：An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "opportunity": "星标增量为 681（0.4%）。若客户正在找可落地的应用，可以把 nextlevelbuilder/ui-ux-pro-max-skill 放进候选，先核对协议、最近提交和维护者是否还在回应问题。"
+    },
+    {
+      "rank": 12,
+      "fullName": "Infisical/infisical",
+      "url": "https://github.com/Infisical/infisical",
+      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "language": "TypeScript",
+      "topics": [
+        "llm"
+      ],
+      "stars": 32175,
+      "delta": 646,
+      "growthPercent": 2.048907355133369,
+      "deltaSource": "snapshot",
+      "createdAt": "2022-08-05T13:50:00Z",
+      "category": "应用",
+      "summary": "infisical：Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "opportunity": "星标增量为 646（2.0%）。涉及 llm。若客户正在找可落地的应用，可以把 Infisical/infisical 放进候选，先核对协议、最近提交和维护者是否还在回应问题。"
+    },
+    {
+      "rank": 13,
+      "fullName": "tt-a1i/archify",
+      "url": "https://github.com/tt-a1i/archify",
+      "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+      "language": "JavaScript",
+      "topics": [
+        "llm"
+      ],
+      "stars": 104027,
+      "delta": 582,
+      "growthPercent": 0.5626178162308473,
+      "deltaSource": "snapshot",
+      "createdAt": "2026-04-15T05:27:37Z",
+      "category": "插件",
+      "summary": "archify：Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill f",
+      "opportunity": "星标增量为 582（0.6%）。涉及 llm。若客户正在找可落地的插件，可以把 tt-a1i/archify 放进候选，先核对协议、最近提交和维护者是否还在回应问题。"
+    },
+    {
+      "rank": 14,
+      "fullName": "debpalash/VoiceStudio",
+      "url": "https://github.com/debpalash/VoiceStudio",
+      "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+      "language": "Python",
+      "topics": [
+        "ai"
+      ],
+      "stars": 123689,
+      "delta": 553,
+      "growthPercent": 0.44909693347193347,
+      "deltaSource": "snapshot",
+      "createdAt": "2026-04-09T21:40:26Z",
+      "category": "工具",
+      "summary": "VoiceStudio：VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 la",
+      "opportunity": "星标增量为 553（0.4%）。涉及 ai。若客户正在找可落地的工具，可以把 debpalash/VoiceStudio 放进候选，先核对协议、最近提交和维护者是否还在回应问题。"
+    },
+    {
+      "rank": 15,
+      "fullName": "DietrichGebert/ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "language": "JavaScript",
+      "topics": [
+        "llm"
+      ],
+      "stars": 205587,
+      "delta": 542,
+      "growthPercent": 0.2643322197566388,
+      "deltaSource": "snapshot",
+      "createdAt": "2026-06-12T00:52:37Z",
+      "category": "插件",
+      "summary": "ponytail：Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "opportunity": "星标增量为 542（0.3%）。涉及 llm。若客户正在找可落地的插件，可以把 DietrichGebert/ponytail 放进候选，先核对协议、最近提交和维护者是否还在回应问题。"
+    },
+    {
+      "rank": 16,
+      "fullName": "affaan-m/ECC",
+      "url": "https://github.com/affaan-m/ECC",
+      "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "language": "JavaScript",
+      "topics": [
+        "llm"
+      ],
+      "stars": 317287,
+      "delta": 542,
+      "growthPercent": 0.1711155661494262,
+      "deltaSource": "snapshot",
+      "createdAt": "2026-01-18T00:51:51Z",
+      "category": "研究",
+      "summary": "ECC：The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "opportunity": "星标增量为 542（0.2%）。涉及 llm。若客户正在找可落地的研究，可以把 affaan-m/ECC 放进候选，先核对协议、最近提交和维护者是否还在回应问题。"
+    },
+    {
+      "rank": 17,
+      "fullName": "GTA-Vl-Port-PC/.github",
+      "url": "https://github.com/GTA-Vl-Port-PC/.github",
+      "description": "Grand Theft Auto VI takes players into the fictional state of Leonida, featuring the iconic Vice City alongside diverse environments, detailed streets, and an expansive criminal underworld.",
+      "language": null,
+      "topics": [],
+      "stars": 713,
+      "delta": 503,
+      "growthPercent": 239.52380952380952,
+      "deltaSource": "snapshot",
+      "createdAt": "2026-12-04T14:53:13Z",
+      "category": "工具",
+      "summary": ".github：Grand Theft Auto VI takes players into the fictional state of Leonida, featuring the iconic Vice City alongside diverse environments, detailed streets, and an expansive cri",
+      "opportunity": "星标增量为 503（239.5%）。若客户正在找可落地的工具，可以把 GTA-Vl-Port-PC/.github 放进候选，先核对协议、最近提交和维护者是否还在回应问题。"
+    },
+    {
+      "rank": 18,
+      "fullName": "mxhm11cr/WSM",
+      "url": "https://github.com/mxhm11cr/WSM",
+      "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
+      "language": "C++",
+      "topics": [],
+      "stars": 3918,
+      "delta": 502,
+      "growthPercent": 14.695550351288055,
+      "deltaSource": "snapshot",
+      "createdAt": "2026-12-02T08:36:55Z",
+      "category": "应用",
+      "summary": "WSM：Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
+      "opportunity": "星标增量为 502（14.7%）。若客户正在找可落地的应用，可以把 mxhm11cr/WSM 放进候选，先核对协议、最近提交和维护者是否还在回应问题。"
+    },
+    {
+      "rank": 19,
+      "fullName": "storytold/craft-anything",
+      "url": "https://github.com/storytold/craft-anything",
+      "description": "Craft Anything: understand how any software works, and craft your own.",
+      "language": "Rust",
+      "topics": [],
+      "stars": 49313,
+      "delta": 497,
+      "growthPercent": 1.0181088167813832,
+      "deltaSource": "snapshot",
+      "createdAt": "2026-10-31T14:50:00Z",
+      "category": "工具",
+      "summary": "craft-anything：Craft Anything: understand how any software works, and craft your own.",
+      "opportunity": "星标增量为 497（1.0%）。若客户正在找可落地的工具，可以把 storytold/craft-anything 放进候选，先核对协议、最近提交和维护者是否还在回应问题。"
+    },
+    {
+      "rank": 20,
+      "fullName": "pbakaus/impeccable",
+      "url": "https://github.com/pbakaus/impeccable",
+      "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+      "language": "Rust",
+      "topics": [
+        "ai",
+        "llm"
+      ],
+      "stars": 122681,
+      "delta": 480,
+      "growthPercent": 0.39279547630543127,
+      "deltaSource": "snapshot",
+      "createdAt": "2025-11-16T01:52:04Z",
+      "category": "工具",
+      "summary": "impeccable：The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+      "opportunity": "星标增量为 480（0.4%）。涉及 ai、llm。若客户正在找可落地的工具，可以把 pbakaus/impeccable 放进候选，先核对协议、最近提交和维护者是否还在回应问题。"
+    },
+    {
+      "rank": 21,
+      "fullName": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "language": "Shell",
+      "topics": [
+        "ai",
+        "llm"
+      ],
+      "stars": 333478,
+      "delta": 473,
+      "growthPercent": 0.142039909310671,
+      "deltaSource": "snapshot",
+      "createdAt": "2025-10-09T19:45:18Z",
+      "category": "框架",
+      "summary": "superpowers：An agentic skills framework & software development methodology that works.",
+      "opportunity": "星标增量为 473（0.1%）。涉及 ai、llm。若客户正在找可落地的框架，可以把 obra/superpowers 放进候选，先核对协议、最近提交和维护者是否还在回应问题。"
+    },
+    {
+      "rank": 22,
+      "fullName": "google-deepmind/formal-papers",
+      "url": "https://github.com/google-deepmind/formal-papers",
+      "description": "Open collection of machine-checked mathematical and computer science formalizations in Lean 4",
+      "language": "Lean",
+      "topics": [],
+      "stars": 461,
+      "delta": 461,
+      "growthPercent": null,
+      "deltaSource": "created-window",
+      "createdAt": "2026-12-04T17:14:54Z",
+      "category": "研究",
+      "summary": "formal-papers：Open collection of machine-checked mathematical and computer science formalizations in Lean 4",
+      "opportunity": "星标增量为 461。若客户正在找可落地的研究，可以把 google-deepmind/formal-papers 放进候选，先核对协议、最近提交和维护者是否还在回应问题。"
+    },
+    {
+      "rank": 23,
+      "fullName": "Nutlope/hallmark",
+      "url": "https://github.com/Nutlope/hallmark",
+      "description": "Anti-AI-slop design skill for Claude Code, Cursor, and Codex.",
+      "language": "CSS",
+      "topics": [],
+      "stars": 67479,
+      "delta": 459,
+      "growthPercent": 0.684870188003581,
+      "deltaSource": "snapshot",
+      "createdAt": "2026-04-27T20:47:10Z",
+      "category": "工具",
+      "summary": "hallmark：Anti-AI-slop design skill for Claude Code, Cursor, and Codex.",
+      "opportunity": "星标增量为 459（0.7%）。若客户正在找可落地的工具，可以把 Nutlope/hallmark 放进候选，先核对协议、最近提交和维护者是否还在回应问题。"
+    },
+    {
+      "rank": 24,
+      "fullName": "viante-ai/free-face-recognition",
+      "url": "https://github.com/viante-ai/free-face-recognition",
+      "description": "face recognition, face recognition sdk, face detection, face match, face attributes, open source face recognition",
+      "language": "Python",
+      "topics": [],
+      "stars": 456,
+      "delta": 456,
+      "growthPercent": null,
+      "deltaSource": "created-window",
+      "createdAt": "2026-12-04T16:13:10Z",
+      "category": "集成",
+      "summary": "free-face-recognition：face recognition, face recognition sdk, face detection, face match, face attributes, open source face recognition",
+      "opportunity": "星标增量为 456。若客户正在找可落地的集成，可以把 viante-ai/free-face-recognition 放进候选，先核对协议、最近提交和维护者是否还在回应问题。"
+    },
+    {
+      "rank": 25,
+      "fullName": "andrewyng/openworker",
+      "url": "https://github.com/andrewyng/openworker",
+      "description": null,
+      "language": "Python",
+      "topics": [],
+      "stars": 21010,
+      "delta": 439,
+      "growthPercent": 2.1340722376160617,
+      "deltaSource": "snapshot",
+      "createdAt": "2026-07-20T01:52:32Z",
+      "category": "工具",
+      "summary": "andrewyng/openworker 没有简介。当前归类为工具。",
+      "opportunity": "星标增量为 439（2.1%）。若客户正在找可落地的工具，可以把 andrewyng/openworker 放进候选，先核对协议、最近提交和维护者是否还在回应问题。"
+    }
+  ]
+}
