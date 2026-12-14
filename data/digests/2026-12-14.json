@@ -1,0 +1,492 @@
+{
+  "date": "2026-12-14",
+  "source": "live",
+  "mode": "delta",
+  "phrase": "过去 24 小时",
+  "previousDate": "2026-12-13",
+  "recommended": [
+    {
+      "fullName": "twobirdsfly/Hentai-Park",
+      "reason": "星标增量为 3526（32.2%）。涉及 saas。若客户正在找可落地的应用，可以把 twobirdsfly/Hentai-Park 放进候选，先核对协议、最近提交和维护者是否还在回应问题。",
+      "signals": [
+        "增速陡",
+        "saas",
+        "AGPL-3.0"
+      ],
+      "category": "应用",
+      "url": "https://github.com/twobirdsfly/Hentai-Park",
+      "stars": 14491,
+      "delta": 3526,
+      "growthPercent": 32.15686274509804
+    },
+    {
+      "fullName": "stablyai/orca",
+      "reason": "星标增量为 3307（1.8%）。涉及 saas。若客户正在找可落地的应用，可以把 stablyai/orca 放进候选，先核对协议、最近提交和维护者是否还在回应问题。",
+      "signals": [
+        "saas",
+        "MIT"
+      ],
+      "category": "应用",
+      "url": "https://github.com/stablyai/orca",
+      "stars": 182256,
+      "delta": 3307,
+      "growthPercent": 1.848012562238403
+    },
+    {
+      "fullName": "BitterSecurity/Decepticon",
+      "reason": "星标增量为 1810（15.8%）。涉及 ai、llm。若客户正在找可落地的工具，可以把 BitterSecurity/Decepticon 放进候选，先核对协议、最近提交和维护者是否还在回应问题。",
+      "signals": [
+        "ai / llm",
+        "Apache-2.0"
+      ],
+      "category": "工具",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "stars": 13271,
+      "delta": 1810,
+      "growthPercent": 15.792688247098857
+    }
+  ],
+  "items": [
+    {
+      "rank": 1,
+      "fullName": "twobirdsfly/Hentai-Park",
+      "url": "https://github.com/twobirdsfly/Hentai-Park",
+      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "language": "TypeScript",
+      "topics": [
+        "saas"
+      ],
+      "stars": 14491,
+      "delta": 3526,
+      "growthPercent": 32.15686274509804,
+      "deltaSource": "snapshot",
+      "createdAt": "2026-10-11T04:00:54Z",
+      "category": "应用",
+      "summary": "Hentai-Park：跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, ",
+      "opportunity": "星标增量为 3526（32.2%）。涉及 saas。若客户正在找可落地的应用，可以把 twobirdsfly/Hentai-Park 放进候选，先核对协议、最近提交和维护者是否还在回应问题。"
+    },
+    {
+      "rank": 2,
+      "fullName": "stablyai/orca",
+      "url": "https://github.com/stablyai/orca",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "language": "TypeScript",
+      "topics": [
+        "saas"
+      ],
+      "stars": 182256,
+      "delta": 3307,
+      "growthPercent": 1.848012562238403,
+      "deltaSource": "snapshot",
+      "createdAt": "2026-03-17T03:28:57Z",
+      "category": "应用",
+      "summary": "orca：Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "opportunity": "星标增量为 3307（1.8%）。涉及 saas。若客户正在找可落地的应用，可以把 stablyai/orca 放进候选，先核对协议、最近提交和维护者是否还在回应问题。"
+    },
+    {
+      "rank": 3,
+      "fullName": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "topics": [
+        "ai",
+        "llm"
+      ],
+      "stars": 13271,
+      "delta": 1810,
+      "growthPercent": 15.792688247098857,
+      "deltaSource": "snapshot",
+      "createdAt": "2025-06-06T12:55:02Z",
+      "category": "工具",
+      "summary": "Decepticon：Autonomous Hacking Agent for Red Team",
+      "opportunity": "星标增量为 1810（15.8%）。涉及 ai、llm。若客户正在找可落地的工具，可以把 BitterSecurity/Decepticon 放进候选，先核对协议、最近提交和维护者是否还在回应问题。"
+    },
+    {
+      "rank": 4,
+      "fullName": "tiann/iDroid",
+      "url": "https://github.com/tiann/iDroid",
+      "description": "Open an app. You're in iOS.",
+      "language": "C++",
+      "topics": [],
+      "stars": 12649,
+      "delta": 1629,
+      "growthPercent": 14.782214156079853,
+      "deltaSource": "snapshot",
+      "createdAt": "2026-12-09T12:52:57Z",
+      "category": "应用",
+      "summary": "iDroid：Open an app. You're in iOS.",
+      "opportunity": "星标增量为 1629（14.8%）。若客户正在找可落地的应用，可以把 tiann/iDroid 放进候选，先核对协议、最近提交和维护者是否还在回应问题。"
+    },
+    {
+      "rank": 5,
+      "fullName": "DietrichGebert/ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "language": "JavaScript",
+      "topics": [
+        "llm"
+      ],
+      "stars": 212953,
+      "delta": 1578,
+      "growthPercent": 0.7465405085748078,
+      "deltaSource": "snapshot",
+      "createdAt": "2026-06-12T00:52:37Z",
+      "category": "插件",
+      "summary": "ponytail：Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "opportunity": "星标增量为 1578（0.7%）。涉及 llm。若客户正在找可落地的插件，可以把 DietrichGebert/ponytail 放进候选，先核对协议、最近提交和维护者是否还在回应问题。"
+    },
+    {
+      "rank": 6,
+      "fullName": "mksglu/context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "language": "JavaScript",
+      "topics": [
+        "llm"
+      ],
+      "stars": 40024,
+      "delta": 1503,
+      "growthPercent": 3.901767866877807,
+      "deltaSource": "snapshot",
+      "createdAt": "2026-02-23T05:56:28Z",
+      "category": "插件",
+      "summary": "context-mode：Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code",
+      "opportunity": "星标增量为 1503（3.9%）。涉及 llm。若客户正在找可落地的插件，可以把 mksglu/context-mode 放进候选，先核对协议、最近提交和维护者是否还在回应问题。"
+    },
+    {
+      "rank": 7,
+      "fullName": "pingdotgg/t3code",
+      "url": "https://github.com/pingdotgg/t3code",
+      "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+      "language": "TypeScript",
+      "topics": [
+        "ai"
+      ],
+      "stars": 100210,
+      "delta": 1424,
+      "growthPercent": 1.4414998076650536,
+      "deltaSource": "snapshot",
+      "createdAt": "2026-02-08T23:46:22Z",
+      "category": "工具",
+      "summary": "t3code：The best way to control Claude Code, Codex and more from any computer or phone",
+      "opportunity": "星标增量为 1424（1.4%）。涉及 ai。若客户正在找可落地的工具，可以把 pingdotgg/t3code 放进候选，先核对协议、最近提交和维护者是否还在回应问题。"
+    },
+    {
+      "rank": 8,
+      "fullName": "BaaRai/ARTEX",
+      "url": "https://github.com/BaaRai/ARTEX",
+      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+      "language": "Go",
+      "topics": [
+        "ai",
+        "llm"
+      ],
+      "stars": 41164,
+      "delta": 1308,
+      "growthPercent": 3.2818145323163384,
+      "deltaSource": "snapshot",
+      "createdAt": "2026-10-08T21:14:39Z",
+      "category": "工具",
+      "summary": "ARTEX：ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+      "opportunity": "星标增量为 1308（3.3%）。涉及 ai、llm。若客户正在找可落地的工具，可以把 BaaRai/ARTEX 放进候选，先核对协议、最近提交和维护者是否还在回应问题。"
+    },
+    {
+      "rank": 9,
+      "fullName": "morluto/rea",
+      "url": "https://github.com/morluto/rea",
+      "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+      "language": "TypeScript",
+      "topics": [
+        "ai"
+      ],
+      "stars": 499174,
+      "delta": 1152,
+      "growthPercent": 0.23131508246623644,
+      "deltaSource": "snapshot",
+      "createdAt": "2026-04-14T00:51:32Z",
+      "category": "插件",
+      "summary": "rea：Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+      "opportunity": "星标增量为 1152（0.2%）。涉及 ai。若客户正在找可落地的插件，可以把 morluto/rea 放进候选，先核对协议、最近提交和维护者是否还在回应问题。"
+    },
+    {
+      "rank": 10,
+      "fullName": "Niko1221/Strata",
+      "url": "https://github.com/Niko1221/Strata",
+      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "language": "C++",
+      "topics": [],
+      "stars": 63244,
+      "delta": 1082,
+      "growthPercent": 1.7406132363823559,
+      "deltaSource": "snapshot",
+      "createdAt": "2026-09-24T16:40:20Z",
+      "category": "工具",
+      "summary": "Strata：Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "opportunity": "星标增量为 1082（1.7%）。若客户正在找可落地的工具，可以把 Niko1221/Strata 放进候选，先核对协议、最近提交和维护者是否还在回应问题。"
+    },
+    {
+      "rank": 11,
+      "fullName": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "topics": [
+        "llm"
+      ],
+      "stars": 346957,
+      "delta": 866,
+      "growthPercent": 0.25022320719117225,
+      "deltaSource": "snapshot",
+      "createdAt": "2026-02-03T11:15:53Z",
+      "category": "工具",
+      "summary": "skills：Skills for Real Engineers. Straight from my .agents directory.",
+      "opportunity": "星标增量为 866（0.3%）。涉及 llm。若客户正在找可落地的工具，可以把 mattpocock/skills 放进候选，先核对协议、最近提交和维护者是否还在回应问题。"
+    },
+    {
+      "rank": 12,
+      "fullName": "abhinavxd/libredesk",
+      "url": "https://github.com/abhinavxd/libredesk",
+      "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+      "language": "Go",
+      "topics": [],
+      "stars": 4724,
+      "delta": 833,
+      "growthPercent": 21.408378308918017,
+      "deltaSource": "snapshot",
+      "createdAt": "2024-05-12T12:14:24Z",
+      "category": "工具",
+      "summary": "libredesk：Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+      "opportunity": "星标增量为 833（21.4%）。若客户正在找可落地的工具，可以把 abhinavxd/libredesk 放进候选，先核对协议、最近提交和维护者是否还在回应问题。"
+    },
+    {
+      "rank": 13,
+      "fullName": "koala73/worldmonitor",
+      "url": "https://github.com/koala73/worldmonitor",
+      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "language": "TypeScript",
+      "topics": [
+        "ai"
+      ],
+      "stars": 94684,
+      "delta": 816,
+      "growthPercent": 0.8693058337239528,
+      "deltaSource": "snapshot",
+      "createdAt": "2026-01-08T17:26:06Z",
+      "category": "插件",
+      "summary": "worldmonitor：Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "opportunity": "星标增量为 816（0.9%）。涉及 ai。若客户正在找可落地的插件，可以把 koala73/worldmonitor 放进候选，先核对协议、最近提交和维护者是否还在回应问题。"
+    },
+    {
+      "rank": 14,
+      "fullName": "cloudflare/security-audit-skill",
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+      "language": "JavaScript",
+      "topics": [
+        "llm"
+      ],
+      "stars": 87514,
+      "delta": 806,
+      "growthPercent": 0.929556672971352,
+      "deltaSource": "snapshot",
+      "createdAt": "2026-06-18T14:08:44Z",
+      "category": "工具",
+      "summary": "security-audit-skill：A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+      "opportunity": "星标增量为 806（0.9%）。涉及 llm。若客户正在找可落地的工具，可以把 cloudflare/security-audit-skill 放进候选，先核对协议、最近提交和维护者是否还在回应问题。"
+    },
+    {
+      "rank": 15,
+      "fullName": "philschmidd/veyra-wallet",
+      "url": "https://github.com/philschmidd/veyra-wallet",
+      "description": "Veyra — A cryptocurrency wallet prototype featuring post-quantum ML-DSA-65 signatures, AES-256 encryption, and a privacy-focused architecture.",
+      "language": "TypeScript",
+      "topics": [],
+      "stars": 773,
+      "delta": 773,
+      "growthPercent": null,
+      "deltaSource": "created-window",
+      "createdAt": "2026-12-14T12:56:57Z",
+      "category": "工具",
+      "summary": "veyra-wallet：Veyra — A cryptocurrency wallet prototype featuring post-quantum ML-DSA-65 signatures, AES-256 encryption, and a privacy-focused architecture.",
+      "opportunity": "星标增量为 773。若客户正在找可落地的工具，可以把 philschmidd/veyra-wallet 放进候选，先核对协议、最近提交和维护者是否还在回应问题。"
+    },
+    {
+      "rank": 16,
+      "fullName": "tt-a1i/archify",
+      "url": "https://github.com/tt-a1i/archify",
+      "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+      "language": "JavaScript",
+      "topics": [
+        "llm"
+      ],
+      "stars": 110103,
+      "delta": 750,
+      "growthPercent": 0.6858522399934158,
+      "deltaSource": "snapshot",
+      "createdAt": "2026-04-15T05:27:37Z",
+      "category": "插件",
+      "summary": "archify：Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill f",
+      "opportunity": "星标增量为 750（0.7%）。涉及 llm。若客户正在找可落地的插件，可以把 tt-a1i/archify 放进候选，先核对协议、最近提交和维护者是否还在回应问题。"
+    },
+    {
+      "rank": 17,
+      "fullName": "alesha-pro/llm.asm",
+      "url": "https://github.com/alesha-pro/llm.asm",
+      "description": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
+      "language": "Assembly",
+      "topics": [
+        "ai",
+        "llm"
+      ],
+      "stars": 7968,
+      "delta": 709,
+      "growthPercent": 9.76718556274969,
+      "deltaSource": "snapshot",
+      "createdAt": "2026-11-25T07:28:51Z",
+      "category": "工具",
+      "summary": "llm.asm：Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in",
+      "opportunity": "星标增量为 709（9.8%）。涉及 ai、llm。若客户正在找可落地的工具，可以把 alesha-pro/llm.asm 放进候选，先核对协议、最近提交和维护者是否还在回应问题。"
+    },
+    {
+      "rank": 18,
+      "fullName": "KeygraphHQ/shannon",
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "language": "TypeScript",
+      "topics": [],
+      "stars": 53862,
+      "delta": 705,
+      "growthPercent": 1.3262599469496021,
+      "deltaSource": "snapshot",
+      "createdAt": "2025-09-27T01:51:47Z",
+      "category": "工具",
+      "summary": "shannon：Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities befor",
+      "opportunity": "星标增量为 705（1.3%）。若客户正在找可落地的工具，可以把 KeygraphHQ/shannon 放进候选，先核对协议、最近提交和维护者是否还在回应问题。"
+    },
+    {
+      "rank": 19,
+      "fullName": "hindsightai/hindsight",
+      "url": "https://github.com/hindsightai/hindsight",
+      "description": "Hindsight: Agent Memory That Learns",
+      "language": "Python",
+      "topics": [
+        "llm"
+      ],
+      "stars": 73046,
+      "delta": 693,
+      "growthPercent": 0.9578040993462607,
+      "deltaSource": "snapshot",
+      "createdAt": "2025-10-30T11:49:48Z",
+      "category": "工具",
+      "summary": "hindsight：Hindsight: Agent Memory That Learns",
+      "opportunity": "星标增量为 693（1.0%）。涉及 llm。若客户正在找可落地的工具，可以把 hindsightai/hindsight 放进候选，先核对协议、最近提交和维护者是否还在回应问题。"
+    },
+    {
+      "rank": 20,
+      "fullName": "magnitudedev/magnitude",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "language": "Rust",
+      "topics": [],
+      "stars": 19424,
+      "delta": 670,
+      "growthPercent": 3.572571184813907,
+      "deltaSource": "snapshot",
+      "createdAt": "2026-06-12T09:06:26Z",
+      "category": "工具",
+      "summary": "magnitude：Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a",
+      "opportunity": "星标增量为 670（3.6%）。若客户正在找可落地的工具，可以把 magnitudedev/magnitude 放进候选，先核对协议、最近提交和维护者是否还在回应问题。"
+    },
+    {
+      "rank": 21,
+      "fullName": "cursor/plugins",
+      "url": "https://github.com/cursor/plugins",
+      "description": "Cursor plugin specification and official plugins",
+      "language": "TypeScript",
+      "topics": [],
+      "stars": 24558,
+      "delta": 660,
+      "growthPercent": 2.7617373838814965,
+      "deltaSource": "snapshot",
+      "createdAt": "2026-01-23T01:57:42Z",
+      "category": "插件",
+      "summary": "plugins：Cursor plugin specification and official plugins",
+      "opportunity": "星标增量为 660（2.8%）。若客户正在找可落地的插件，可以把 cursor/plugins 放进候选，先核对协议、最近提交和维护者是否还在回应问题。"
+    },
+    {
+      "rank": 22,
+      "fullName": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "description": "The agent that grows with you",
+      "language": "Python",
+      "topics": [
+        "ai",
+        "llm"
+      ],
+      "stars": 272075,
+      "delta": 649,
+      "growthPercent": 0.23910752838711105,
+      "deltaSource": "snapshot",
+      "createdAt": "2025-07-22T22:22:28Z",
+      "category": "研究",
+      "summary": "hermes-agent：The agent that grows with you",
+      "opportunity": "星标增量为 649（0.2%）。涉及 ai、llm。若客户正在找可落地的研究，可以把 NousResearch/hermes-agent 放进候选，先核对协议、最近提交和维护者是否还在回应问题。"
+    },
+    {
+      "rank": 23,
+      "fullName": "affaan-m/ECC",
+      "url": "https://github.com/affaan-m/ECC",
+      "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "language": "JavaScript",
+      "topics": [
+        "llm"
+      ],
+      "stars": 322760,
+      "delta": 582,
+      "growthPercent": 0.18064548169024577,
+      "deltaSource": "snapshot",
+      "createdAt": "2026-01-18T00:51:51Z",
+      "category": "研究",
+      "summary": "ECC：The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "opportunity": "星标增量为 582（0.2%）。涉及 llm。若客户正在找可落地的研究，可以把 affaan-m/ECC 放进候选，先核对协议、最近提交和维护者是否还在回应问题。"
+    },
+    {
+      "rank": 24,
+      "fullName": "AlexsJones/llmfit",
+      "url": "https://github.com/AlexsJones/llmfit",
+      "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
+      "language": "Rust",
+      "topics": [
+        "llm"
+      ],
+      "stars": 40603,
+      "delta": 574,
+      "growthPercent": 1.433960378725424,
+      "deltaSource": "snapshot",
+      "createdAt": "2026-02-15T16:11:31Z",
+      "category": "工具",
+      "summary": "llmfit：Hundreds of models & providers. One command to find what runs on your hardware.",
+      "opportunity": "星标增量为 574（1.4%）。涉及 llm。若客户正在找可落地的工具，可以把 AlexsJones/llmfit 放进候选，先核对协议、最近提交和维护者是否还在回应问题。"
+    },
+    {
+      "rank": 25,
+      "fullName": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "language": "Shell",
+      "topics": [
+        "ai",
+        "llm"
+      ],
+      "stars": 337688,
+      "delta": 574,
+      "growthPercent": 0.1702688111440047,
+      "deltaSource": "snapshot",
+      "createdAt": "2025-10-09T19:45:18Z",
+      "category": "框架",
+      "summary": "superpowers：An agentic skills framework & software development methodology that works.",
+      "opportunity": "星标增量为 574（0.2%）。涉及 ai、llm。若客户正在找可落地的框架，可以把 obra/superpowers 放进候选，先核对协议、最近提交和维护者是否还在回应问题。"
+    }
+  ]
+}
