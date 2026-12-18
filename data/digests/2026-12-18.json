@@ -1,0 +1,483 @@
+{
+  "date": "2026-12-18",
+  "source": "live",
+  "mode": "delta",
+  "phrase": "过去 24 小时",
+  "previousDate": "2026-12-17",
+  "recommended": [
+    {
+      "fullName": "walidboulanouar/freefall",
+      "reason": "星标增量为 6113（29.1%）。涉及 llm。若客户正在找可落地的工具，可以把 walidboulanouar/freefall 放进候选，先核对协议、最近提交和维护者是否还在回应问题。",
+      "signals": [
+        "增速陡",
+        "llm",
+        "MIT"
+      ],
+      "category": "工具",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "stars": 27151,
+      "delta": 6113,
+      "growthPercent": 29.056944576480653
+    },
+    {
+      "fullName": "stablyai/orca",
+      "reason": "星标增量为 2830（1.5%）。涉及 saas。若客户正在找可落地的应用，可以把 stablyai/orca 放进候选，先核对协议、最近提交和维护者是否还在回应问题。",
+      "signals": [
+        "saas",
+        "MIT"
+      ],
+      "category": "应用",
+      "url": "https://github.com/stablyai/orca",
+      "stars": 192716,
+      "delta": 2830,
+      "growthPercent": 1.4903679049534984
+    },
+    {
+      "fullName": "saadkamal/opensky",
+      "reason": "星标增量为 1484（41.6%）。若客户正在找可落地的工具，可以把 saadkamal/opensky 放进候选，先核对协议、最近提交和维护者是否还在回应问题。",
+      "signals": [
+        "增速陡",
+        "MIT"
+      ],
+      "category": "工具",
+      "url": "https://github.com/saadkamal/opensky",
+      "stars": 5052,
+      "delta": 1484,
+      "growthPercent": 41.591928251121075
+    }
+  ],
+  "items": [
+    {
+      "rank": 1,
+      "fullName": "walidboulanouar/freefall",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "language": "Python",
+      "topics": [
+        "llm"
+      ],
+      "stars": 27151,
+      "delta": 6113,
+      "growthPercent": 29.056944576480653,
+      "deltaSource": "snapshot",
+      "createdAt": "2026-12-15T00:03:35Z",
+      "category": "工具",
+      "summary": "freefall：The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "opportunity": "星标增量为 6113（29.1%）。涉及 llm。若客户正在找可落地的工具，可以把 walidboulanouar/freefall 放进候选，先核对协议、最近提交和维护者是否还在回应问题。"
+    },
+    {
+      "rank": 2,
+      "fullName": "stablyai/orca",
+      "url": "https://github.com/stablyai/orca",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "language": "TypeScript",
+      "topics": [
+        "saas"
+      ],
+      "stars": 192716,
+      "delta": 2830,
+      "growthPercent": 1.4903679049534984,
+      "deltaSource": "snapshot",
+      "createdAt": "2026-03-17T03:28:57Z",
+      "category": "应用",
+      "summary": "orca：Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "opportunity": "星标增量为 2830（1.5%）。涉及 saas。若客户正在找可落地的应用，可以把 stablyai/orca 放进候选，先核对协议、最近提交和维护者是否还在回应问题。"
+    },
+    {
+      "rank": 3,
+      "fullName": "saadkamal/opensky",
+      "url": "https://github.com/saadkamal/opensky",
+      "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
+      "language": "JavaScript",
+      "topics": [],
+      "stars": 5052,
+      "delta": 1484,
+      "growthPercent": 41.591928251121075,
+      "deltaSource": "snapshot",
+      "createdAt": "2026-12-14T22:23:08Z",
+      "category": "工具",
+      "summary": "opensky：The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Olla",
+      "opportunity": "星标增量为 1484（41.6%）。若客户正在找可落地的工具，可以把 saadkamal/opensky 放进候选，先核对协议、最近提交和维护者是否还在回应问题。"
+    },
+    {
+      "rank": 4,
+      "fullName": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "topics": [
+        "llm"
+      ],
+      "stars": 351148,
+      "delta": 1174,
+      "growthPercent": 0.33545349083074744,
+      "deltaSource": "snapshot",
+      "createdAt": "2026-02-03T11:15:53Z",
+      "category": "工具",
+      "summary": "skills：Skills for Real Engineers. Straight from my .agents directory.",
+      "opportunity": "星标增量为 1174（0.3%）。涉及 llm。若客户正在找可落地的工具，可以把 mattpocock/skills 放进候选，先核对协议、最近提交和维护者是否还在回应问题。"
+    },
+    {
+      "rank": 5,
+      "fullName": "shanraisshan/claude-code-best-practice",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "language": "HTML",
+      "topics": [
+        "ai",
+        "llm"
+      ],
+      "stars": 72793,
+      "delta": 1146,
+      "growthPercent": 1.5995087023880972,
+      "deltaSource": "snapshot",
+      "createdAt": "2025-10-31T14:15:28Z",
+      "category": "工具",
+      "summary": "claude-code-best-practice：from vibe coding to agentic engineering - practice makes claude perfect",
+      "opportunity": "星标增量为 1146（1.6%）。涉及 ai、llm。若客户正在找可落地的工具，可以把 shanraisshan/claude-code-best-practice 放进候选，先核对协议、最近提交和维护者是否还在回应问题。"
+    },
+    {
+      "rank": 6,
+      "fullName": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "topics": [
+        "ai",
+        "llm"
+      ],
+      "stars": 19410,
+      "delta": 1118,
+      "growthPercent": 6.1119615132298275,
+      "deltaSource": "snapshot",
+      "createdAt": "2025-06-06T12:55:02Z",
+      "category": "工具",
+      "summary": "Decepticon：Autonomous Hacking Agent for Red Team",
+      "opportunity": "星标增量为 1118（6.1%）。涉及 ai、llm。若客户正在找可落地的工具，可以把 BitterSecurity/Decepticon 放进候选，先核对协议、最近提交和维护者是否还在回应问题。"
+    },
+    {
+      "rank": 7,
+      "fullName": "openai/plugins",
+      "url": "https://github.com/openai/plugins",
+      "description": "OpenAI Plugins",
+      "language": "JavaScript",
+      "topics": [],
+      "stars": 11533,
+      "delta": 1091,
+      "growthPercent": 10.448190001915341,
+      "deltaSource": "snapshot",
+      "createdAt": "2026-03-04T21:52:32Z",
+      "category": "插件",
+      "summary": "plugins：OpenAI Plugins",
+      "opportunity": "星标增量为 1091（10.4%）。若客户正在找可落地的插件，可以把 openai/plugins 放进候选，先核对协议、最近提交和维护者是否还在回应问题。"
+    },
+    {
+      "rank": 8,
+      "fullName": "morluto/rea",
+      "url": "https://github.com/morluto/rea",
+      "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+      "language": "TypeScript",
+      "topics": [
+        "ai"
+      ],
+      "stars": 503190,
+      "delta": 1063,
+      "growthPercent": 0.21169943062213345,
+      "deltaSource": "snapshot",
+      "createdAt": "2026-04-14T00:51:32Z",
+      "category": "插件",
+      "summary": "rea：Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+      "opportunity": "星标增量为 1063（0.2%）。涉及 ai。若客户正在找可落地的插件，可以把 morluto/rea 放进候选，先核对协议、最近提交和维护者是否还在回应问题。"
+    },
+    {
+      "rank": 9,
+      "fullName": "SirilLM/siri-llm",
+      "url": "https://github.com/SirilLM/siri-llm",
+      "description": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
+      "language": "JavaScript",
+      "topics": [
+        "llm"
+      ],
+      "stars": 1739,
+      "delta": 1042,
+      "growthPercent": 149.49784791965567,
+      "deltaSource": "snapshot",
+      "createdAt": "2026-12-16T14:01:50Z",
+      "category": "工具",
+      "summary": "siri-llm：Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
+      "opportunity": "星标增量为 1042（149.5%）。涉及 llm。若客户正在找可落地的工具，可以把 SirilLM/siri-llm 放进候选，先核对协议、最近提交和维护者是否还在回应问题。"
+    },
+    {
+      "rank": 10,
+      "fullName": "BaaRai/ARTEX",
+      "url": "https://github.com/BaaRai/ARTEX",
+      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+      "language": "Go",
+      "topics": [
+        "ai",
+        "llm"
+      ],
+      "stars": 45361,
+      "delta": 1021,
+      "growthPercent": 2.3026612539467752,
+      "deltaSource": "snapshot",
+      "createdAt": "2026-10-08T21:14:39Z",
+      "category": "工具",
+      "summary": "ARTEX：ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+      "opportunity": "星标增量为 1021（2.3%）。涉及 ai、llm。若客户正在找可落地的工具，可以把 BaaRai/ARTEX 放进候选，先核对协议、最近提交和维护者是否还在回应问题。"
+    },
+    {
+      "rank": 11,
+      "fullName": "pingdotgg/t3code",
+      "url": "https://github.com/pingdotgg/t3code",
+      "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+      "language": "TypeScript",
+      "topics": [
+        "ai"
+      ],
+      "stars": 104201,
+      "delta": 1003,
+      "growthPercent": 0.9719180604275277,
+      "deltaSource": "snapshot",
+      "createdAt": "2026-02-08T23:46:22Z",
+      "category": "工具",
+      "summary": "t3code：The best way to control Claude Code, Codex and more from any computer or phone",
+      "opportunity": "星标增量为 1003（1.0%）。涉及 ai。若客户正在找可落地的工具，可以把 pingdotgg/t3code 放进候选，先核对协议、最近提交和维护者是否还在回应问题。"
+    },
+    {
+      "rank": 12,
+      "fullName": "lymvista/DeskDive",
+      "url": "https://github.com/lymvista/DeskDive",
+      "description": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
+      "language": "Rust",
+      "topics": [],
+      "stars": 2460,
+      "delta": 957,
+      "growthPercent": 63.67265469061876,
+      "deltaSource": "snapshot",
+      "createdAt": "2026-12-15T09:45:49Z",
+      "category": "工具",
+      "summary": "DeskDive：Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
+      "opportunity": "星标增量为 957（63.7%）。若客户正在找可落地的工具，可以把 lymvista/DeskDive 放进候选，先核对协议、最近提交和维护者是否还在回应问题。"
+    },
+    {
+      "rank": 13,
+      "fullName": "tiann/iDroid",
+      "url": "https://github.com/tiann/iDroid",
+      "description": "Open an app. You're in iOS.",
+      "language": "C++",
+      "topics": [],
+      "stars": 15741,
+      "delta": 836,
+      "growthPercent": 5.608856088560885,
+      "deltaSource": "snapshot",
+      "createdAt": "2026-12-09T12:52:57Z",
+      "category": "应用",
+      "summary": "iDroid：Open an app. You're in iOS.",
+      "opportunity": "星标增量为 836（5.6%）。若客户正在找可落地的应用，可以把 tiann/iDroid 放进候选，先核对协议、最近提交和维护者是否还在回应问题。"
+    },
+    {
+      "rank": 14,
+      "fullName": "azakhary/humanoit",
+      "url": "https://github.com/azakhary/humanoit",
+      "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+      "language": "JavaScript",
+      "topics": [],
+      "stars": 1763,
+      "delta": 768,
+      "growthPercent": 77.1859296482412,
+      "deltaSource": "snapshot",
+      "createdAt": "2026-12-15T16:09:30Z",
+      "category": "工具",
+      "summary": "humanoit：Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+      "opportunity": "星标增量为 768（77.2%）。若客户正在找可落地的工具，可以把 azakhary/humanoit 放进候选，先核对协议、最近提交和维护者是否还在回应问题。"
+    },
+    {
+      "rank": 15,
+      "fullName": "heygen-com/hyperframes",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+      "language": "TypeScript",
+      "topics": [
+        "ai"
+      ],
+      "stars": 109756,
+      "delta": 713,
+      "growthPercent": 0.6538704914574984,
+      "deltaSource": "snapshot",
+      "createdAt": "2026-03-10T01:51:06Z",
+      "category": "应用",
+      "summary": "hyperframes：Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+      "opportunity": "星标增量为 713（0.7%）。涉及 ai。若客户正在找可落地的应用，可以把 heygen-com/hyperframes 放进候选，先核对协议、最近提交和维护者是否还在回应问题。"
+    },
+    {
+      "rank": 16,
+      "fullName": "yushu-ing/MacOverseas",
+      "url": "https://github.com/yushu-ing/MacOverseas",
+      "description": "【Mac外区伴侣 / MacOverseas】原生 macOS 跨区 Apple 生态体检与解锁启动台（Liquid Glass · 简体中文 / 日本語）",
+      "language": "Swift",
+      "topics": [],
+      "stars": 709,
+      "delta": 709,
+      "growthPercent": null,
+      "deltaSource": "created-window",
+      "createdAt": "2026-12-16T07:40:07Z",
+      "category": "应用",
+      "summary": "MacOverseas：【Mac外区伴侣 / MacOverseas】原生 macOS 跨区 Apple 生态体检与解锁启动台（Liquid Glass · 简体中文 / 日本語）",
+      "opportunity": "星标增量为 709。若客户正在找可落地的应用，可以把 yushu-ing/MacOverseas 放进候选，先核对协议、最近提交和维护者是否还在回应问题。"
+    },
+    {
+      "rank": 17,
+      "fullName": "DietrichGebert/ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "language": "JavaScript",
+      "topics": [
+        "llm"
+      ],
+      "stars": 215576,
+      "delta": 671,
+      "growthPercent": 0.3122309857844163,
+      "deltaSource": "snapshot",
+      "createdAt": "2026-06-12T00:52:37Z",
+      "category": "插件",
+      "summary": "ponytail：Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "opportunity": "星标增量为 671（0.3%）。涉及 llm。若客户正在找可落地的插件，可以把 DietrichGebert/ponytail 放进候选，先核对协议、最近提交和维护者是否还在回应问题。"
+    },
+    {
+      "rank": 18,
+      "fullName": "twobirdsfly/Hentai-Park",
+      "url": "https://github.com/twobirdsfly/Hentai-Park",
+      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "language": "TypeScript",
+      "topics": [
+        "saas"
+      ],
+      "stars": 19469,
+      "delta": 649,
+      "growthPercent": 3.4484590860786395,
+      "deltaSource": "snapshot",
+      "createdAt": "2026-10-11T04:00:54Z",
+      "category": "应用",
+      "summary": "Hentai-Park：跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, ",
+      "opportunity": "星标增量为 649（3.4%）。涉及 saas。若客户正在找可落地的应用，可以把 twobirdsfly/Hentai-Park 放进候选，先核对协议、最近提交和维护者是否还在回应问题。"
+    },
+    {
+      "rank": 19,
+      "fullName": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "language": "Shell",
+      "topics": [
+        "ai",
+        "llm"
+      ],
+      "stars": 339946,
+      "delta": 621,
+      "growthPercent": 0.1830103882708318,
+      "deltaSource": "snapshot",
+      "createdAt": "2025-10-09T19:45:18Z",
+      "category": "框架",
+      "summary": "superpowers：An agentic skills framework & software development methodology that works.",
+      "opportunity": "星标增量为 621（0.2%）。涉及 ai、llm。若客户正在找可落地的框架，可以把 obra/superpowers 放进候选，先核对协议、最近提交和维护者是否还在回应问题。"
+    },
+    {
+      "rank": 20,
+      "fullName": "magnitudedev/magnitude",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "language": "Rust",
+      "topics": [],
+      "stars": 21895,
+      "delta": 522,
+      "growthPercent": 2.4423337856173677,
+      "deltaSource": "snapshot",
+      "createdAt": "2026-06-12T09:06:26Z",
+      "category": "工具",
+      "summary": "magnitude：Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a",
+      "opportunity": "星标增量为 522（2.4%）。若客户正在找可落地的工具，可以把 magnitudedev/magnitude 放进候选，先核对协议、最近提交和维护者是否还在回应问题。"
+    },
+    {
+      "rank": 21,
+      "fullName": "arkanapatrick/AI-Waifu-Generator",
+      "url": "https://github.com/arkanapatrick/AI-Waifu-Generator",
+      "description": "AI waifu generator: create an anime girlfriend (or husbando) who chats, remembers you and sends pictures. Not a streaming site or API, no code needed. 18+. Start free: https://dchai.in/g/github.com/ss",
+      "language": "Python",
+      "topics": [],
+      "stars": 502,
+      "delta": 502,
+      "growthPercent": null,
+      "deltaSource": "created-window",
+      "createdAt": "2026-12-17T18:14:39Z",
+      "category": "工具",
+      "summary": "AI-Waifu-Generator：AI waifu generator: create an anime girlfriend (or husbando) who chats, remembers you and sends pictures. Not a streaming site or API, no code needed. 18+. Start",
+      "opportunity": "星标增量为 502。若客户正在找可落地的工具，可以把 arkanapatrick/AI-Waifu-Generator 放进候选，先核对协议、最近提交和维护者是否还在回应问题。"
+    },
+    {
+      "rank": 22,
+      "fullName": "erlansandi76/AI-Futa-Manhwa-Generator",
+      "url": "https://github.com/erlansandi76/AI-Futa-Manhwa-Generator",
+      "description": "Uncensored AI futa & manhwa character generator: trans and futa-style adult characters in anime or webtoon style, with chat, pictures and short videos. 18+ only. Try it: https://dchai.in/g/github.com/tn",
+      "language": "Python",
+      "topics": [],
+      "stars": 500,
+      "delta": 500,
+      "growthPercent": null,
+      "deltaSource": "created-window",
+      "createdAt": "2026-12-17T18:20:29Z",
+      "category": "工具",
+      "summary": "AI-Futa-Manhwa-Generator：Uncensored AI futa & manhwa character generator: trans and futa-style adult characters in anime or webtoon style, with chat, pictures and short videos. 18+",
+      "opportunity": "星标增量为 500。若客户正在找可落地的工具，可以把 erlansandi76/AI-Futa-Manhwa-Generator 放进候选，先核对协议、最近提交和维护者是否还在回应问题。"
+    },
+    {
+      "rank": 23,
+      "fullName": "anbianpatrick/AI-Manga-Girl-Generator",
+      "url": "https://github.com/anbianpatrick/AI-Manga-Girl-Generator",
+      "description": "AI manga girl generator: design your own manga or anime heroine and get new pictures of her on request. Not a manga reader or downloader. Runs in the browser, 18+. Try it: https://dchai.in/g/github.com/ss",
+      "language": "Python",
+      "topics": [],
+      "stars": 495,
+      "delta": 495,
+      "growthPercent": null,
+      "deltaSource": "created-window",
+      "createdAt": "2026-12-17T16:15:28Z",
+      "category": "工具",
+      "summary": "AI-Manga-Girl-Generator：AI manga girl generator: design your own manga or anime heroine and get new pictures of her on request. Not a manga reader or downloader. Runs in the browse",
+      "opportunity": "星标增量为 495。若客户正在找可落地的工具，可以把 anbianpatrick/AI-Manga-Girl-Generator 放进候选，先核对协议、最近提交和维护者是否还在回应问题。"
+    },
+    {
+      "rank": 24,
+      "fullName": "Niko1221/Strata",
+      "url": "https://github.com/Niko1221/Strata",
+      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "language": "C++",
+      "topics": [],
+      "stars": 65538,
+      "delta": 463,
+      "growthPercent": 0.7114867460622359,
+      "deltaSource": "snapshot",
+      "createdAt": "2026-09-24T16:40:20Z",
+      "category": "工具",
+      "summary": "Strata：Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "opportunity": "星标增量为 463（0.7%）。若客户正在找可落地的工具，可以把 Niko1221/Strata 放进候选，先核对协议、最近提交和维护者是否还在回应问题。"
+    },
+    {
+      "rank": 25,
+      "fullName": "xzx34/PaperDraw",
+      "url": "https://github.com/xzx34/PaperDraw",
+      "description": "PaperDraw is a harness for drawing the figures and tables of research papers, operated by agents such as Claude Code and Codex",
+      "language": "Python",
+      "topics": [
+        "llm"
+      ],
+      "stars": 692,
+      "delta": 460,
+      "growthPercent": 198.27586206896552,
+      "deltaSource": "snapshot",
+      "createdAt": "2026-12-16T21:50:17Z",
+      "category": "研究",
+      "summary": "PaperDraw：PaperDraw is a harness for drawing the figures and tables of research papers, operated by agents such as Claude Code and Codex",
+      "opportunity": "星标增量为 460（198.3%）。涉及 llm。若客户正在找可落地的研究，可以把 xzx34/PaperDraw 放进候选，先核对协议、最近提交和维护者是否还在回应问题。"
+    }
+  ]
+}
