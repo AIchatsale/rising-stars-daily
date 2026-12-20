@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-19T06:01:44.022Z",
-  "latest": "2026-12-19",
+  "generatedAt": "2026-12-20T06:08:05.092Z",
+  "latest": "2026-12-20",
   "dates": [
     "2026-10-17",
     "2026-10-18",
@@ -64,7 +64,8 @@
     "2026-12-16",
     "2026-12-17",
     "2026-12-18",
-    "2026-12-19"
+    "2026-12-19",
+    "2026-12-20"
   ],
   "filters": {
     "languages": [
@@ -663,6 +664,15 @@
       "source": "live",
       "mode": "delta",
       "previousDate": "2026-12-18",
+      "llm": "skipped",
+      "email": "sent",
+      "itemCount": 25
+    },
+    {
+      "date": "2026-12-20",
+      "source": "live",
+      "mode": "delta",
+      "previousDate": "2026-12-19",
       "llm": "skipped",
       "email": "sent",
       "itemCount": 25
