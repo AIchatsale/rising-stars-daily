@@ -1,0 +1,487 @@
+{
+  "date": "2027-01-01",
+  "source": "live",
+  "mode": "delta",
+  "phrase": "过去 24 小时",
+  "previousDate": "2026-12-31",
+  "recommended": [
+    {
+      "fullName": "DeadInternetStudios/wet-pixels",
+      "reason": "星标增量为 1510（53.7%）。涉及 llm、games。若客户正在找可落地的工具，可以把 DeadInternetStudios/wet-pixels 放进候选，先核对协议、最近提交和维护者是否还在回应问题。",
+      "signals": [
+        "增速陡",
+        "llm / games",
+        "MIT"
+      ],
+      "category": "工具",
+      "url": "https://github.com/DeadInternetStudios/wet-pixels",
+      "stars": 4321,
+      "delta": 1510,
+      "growthPercent": 53.71753824261829
+    },
+    {
+      "fullName": "physicsdolphin/nv-uefi-unlocker",
+      "reason": "星标增量为 1648（25.4%）。若客户正在找可落地的工具，可以把 physicsdolphin/nv-uefi-unlocker 放进候选，先核对协议、最近提交和维护者是否还在回应问题。",
+      "signals": [
+        "增速陡",
+        "GPL-2.0"
+      ],
+      "category": "工具",
+      "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+      "stars": 8143,
+      "delta": 1648,
+      "growthPercent": 25.373364126250962
+    },
+    {
+      "fullName": "stablyai/orca",
+      "reason": "星标增量为 1767（0.8%）。涉及 saas。若客户正在找可落地的应用，可以把 stablyai/orca 放进候选，先核对协议、最近提交和维护者是否还在回应问题。",
+      "signals": [
+        "saas",
+        "MIT"
+      ],
+      "category": "应用",
+      "url": "https://github.com/stablyai/orca",
+      "stars": 228751,
+      "delta": 1767,
+      "growthPercent": 0.7784689669756458
+    }
+  ],
+  "items": [
+    {
+      "rank": 1,
+      "fullName": "stablyai/orca",
+      "url": "https://github.com/stablyai/orca",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "language": "TypeScript",
+      "topics": [
+        "saas"
+      ],
+      "stars": 228751,
+      "delta": 1767,
+      "growthPercent": 0.7784689669756458,
+      "deltaSource": "snapshot",
+      "createdAt": "2026-03-17T03:28:57Z",
+      "category": "应用",
+      "summary": "orca：Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "opportunity": "星标增量为 1767（0.8%）。涉及 saas。若客户正在找可落地的应用，可以把 stablyai/orca 放进候选，先核对协议、最近提交和维护者是否还在回应问题。"
+    },
+    {
+      "rank": 2,
+      "fullName": "physicsdolphin/nv-uefi-unlocker",
+      "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+      "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+      "language": "Rust",
+      "topics": [],
+      "stars": 8143,
+      "delta": 1648,
+      "growthPercent": 25.373364126250962,
+      "deltaSource": "snapshot",
+      "createdAt": "2026-10-26T06:22:24Z",
+      "category": "工具",
+      "summary": "nv-uefi-unlocker：UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed",
+      "opportunity": "星标增量为 1648（25.4%）。若客户正在找可落地的工具，可以把 physicsdolphin/nv-uefi-unlocker 放进候选，先核对协议、最近提交和维护者是否还在回应问题。"
+    },
+    {
+      "rank": 3,
+      "fullName": "DeadInternetStudios/wet-pixels",
+      "url": "https://github.com/DeadInternetStudios/wet-pixels",
+      "description": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
+      "language": "Python",
+      "topics": [
+        "llm",
+        "games"
+      ],
+      "stars": 4321,
+      "delta": 1510,
+      "growthPercent": 53.71753824261829,
+      "deltaSource": "snapshot",
+      "createdAt": "2026-12-30T17:21:59Z",
+      "category": "工具",
+      "summary": "wet-pixels：Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
+      "opportunity": "星标增量为 1510（53.7%）。涉及 llm、games。若客户正在找可落地的工具，可以把 DeadInternetStudios/wet-pixels 放进候选，先核对协议、最近提交和维护者是否还在回应问题。"
+    },
+    {
+      "rank": 4,
+      "fullName": "ccch1mneyyy/dsh-Go",
+      "url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+      "language": "Dart",
+      "topics": [
+        "llm"
+      ],
+      "stars": 87791,
+      "delta": 1290,
+      "growthPercent": 1.4913122391648652,
+      "deltaSource": "snapshot",
+      "createdAt": "2026-10-25T08:09:52Z",
+      "category": "插件",
+      "summary": "dsh-Go：dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+      "opportunity": "星标增量为 1290（1.5%）。涉及 llm。若客户正在找可落地的插件，可以把 ccch1mneyyy/dsh-Go 放进候选，先核对协议、最近提交和维护者是否还在回应问题。"
+    },
+    {
+      "rank": 5,
+      "fullName": "kalil0321/reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "language": "Python",
+      "topics": [],
+      "stars": 17589,
+      "delta": 1255,
+      "growthPercent": 7.683359862862741,
+      "deltaSource": "snapshot",
+      "createdAt": "2025-12-23T14:04:45Z",
+      "category": "工具",
+      "summary": "reverse-api-engineer：Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "opportunity": "星标增量为 1255（7.7%）。若客户正在找可落地的工具，可以把 kalil0321/reverse-api-engineer 放进候选，先核对协议、最近提交和维护者是否还在回应问题。"
+    },
+    {
+      "rank": 6,
+      "fullName": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "topics": [
+        "llm"
+      ],
+      "stars": 363876,
+      "delta": 1056,
+      "growthPercent": 0.2910534149164875,
+      "deltaSource": "snapshot",
+      "createdAt": "2026-02-03T11:15:53Z",
+      "category": "工具",
+      "summary": "skills：Skills for Real Engineers. Straight from my .agents directory.",
+      "opportunity": "星标增量为 1056（0.3%）。涉及 llm。若客户正在找可落地的工具，可以把 mattpocock/skills 放进候选，先核对协议、最近提交和维护者是否还在回应问题。"
+    },
+    {
+      "rank": 7,
+      "fullName": "shinyobjectz/raea",
+      "url": "https://github.com/shinyobjectz/raea",
+      "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+      "language": "TypeScript",
+      "topics": [
+        "games"
+      ],
+      "stars": 9893,
+      "delta": 1045,
+      "growthPercent": 11.810578661844485,
+      "deltaSource": "snapshot",
+      "createdAt": "2026-10-18T18:08:48Z",
+      "category": "工具",
+      "summary": "raea：Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Win",
+      "opportunity": "星标增量为 1045（11.8%）。涉及 games。若客户正在找可落地的工具，可以把 shinyobjectz/raea 放进候选，先核对协议、最近提交和维护者是否还在回应问题。"
+    },
+    {
+      "rank": 8,
+      "fullName": "0x0funky/agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "language": "Python",
+      "topics": [
+        "llm"
+      ],
+      "stars": 16221,
+      "delta": 1008,
+      "growthPercent": 6.625912048905541,
+      "deltaSource": "snapshot",
+      "createdAt": "2026-04-23T20:52:52Z",
+      "category": "工具",
+      "summary": "agent-sprite-forge：Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "opportunity": "星标增量为 1008（6.6%）。涉及 llm。若客户正在找可落地的工具，可以把 0x0funky/agent-sprite-forge 放进候选，先核对协议、最近提交和维护者是否还在回应问题。"
+    },
+    {
+      "rank": 9,
+      "fullName": "BaaRai/ARTEX",
+      "url": "https://github.com/BaaRai/ARTEX",
+      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+      "language": "Go",
+      "topics": [
+        "ai",
+        "llm"
+      ],
+      "stars": 61210,
+      "delta": 1003,
+      "growthPercent": 1.6659192452704836,
+      "deltaSource": "snapshot",
+      "createdAt": "2026-10-08T21:14:39Z",
+      "category": "工具",
+      "summary": "ARTEX：ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+      "opportunity": "星标增量为 1003（1.7%）。涉及 ai、llm。若客户正在找可落地的工具，可以把 BaaRai/ARTEX 放进候选，先核对协议、最近提交和维护者是否还在回应问题。"
+    },
+    {
+      "rank": 10,
+      "fullName": "morluto/rea",
+      "url": "https://github.com/morluto/rea",
+      "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+      "language": "TypeScript",
+      "topics": [
+        "ai"
+      ],
+      "stars": 518624,
+      "delta": 1000,
+      "growthPercent": 0.19319042393706629,
+      "deltaSource": "snapshot",
+      "createdAt": "2026-04-14T00:51:32Z",
+      "category": "插件",
+      "summary": "rea：Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+      "opportunity": "星标增量为 1000（0.2%）。涉及 ai。若客户正在找可落地的插件，可以把 morluto/rea 放进候选，先核对协议、最近提交和维护者是否还在回应问题。"
+    },
+    {
+      "rank": 11,
+      "fullName": "destacalestari56/wan-motion-review",
+      "url": "https://github.com/destacalestari56/wan-motion-review",
+      "description": "Best Free AI Image And Realistic Video Generation Tools: https://pornsamurai.com/",
+      "language": null,
+      "topics": [],
+      "stars": 996,
+      "delta": 996,
+      "growthPercent": null,
+      "deltaSource": "created-window",
+      "createdAt": "2026-12-31T20:57:16Z",
+      "category": "工具",
+      "summary": "wan-motion-review：Best Free AI Image And Realistic Video Generation Tools: https://pornsamurai.com/",
+      "opportunity": "星标增量为 996。若客户正在找可落地的工具，可以把 destacalestari56/wan-motion-review 放进候选，先核对协议、最近提交和维护者是否还在回应问题。"
+    },
+    {
+      "rank": 12,
+      "fullName": "pingdotgg/t3code",
+      "url": "https://github.com/pingdotgg/t3code",
+      "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+      "language": "TypeScript",
+      "topics": [
+        "ai"
+      ],
+      "stars": 119773,
+      "delta": 992,
+      "growthPercent": 0.8351504028422054,
+      "deltaSource": "snapshot",
+      "createdAt": "2026-02-08T23:46:22Z",
+      "category": "工具",
+      "summary": "t3code：The best way to control Claude Code, Codex and more from any computer or phone",
+      "opportunity": "星标增量为 992（0.8%）。涉及 ai。若客户正在找可落地的工具，可以把 pingdotgg/t3code 放进候选，先核对协议、最近提交和维护者是否还在回应问题。"
+    },
+    {
+      "rank": 13,
+      "fullName": "hindsightai/hindsight",
+      "url": "https://github.com/hindsightai/hindsight",
+      "description": "Hindsight: Agent Memory That Learns",
+      "language": "Python",
+      "topics": [
+        "llm"
+      ],
+      "stars": 78303,
+      "delta": 984,
+      "growthPercent": 1.2726496721375082,
+      "deltaSource": "snapshot",
+      "createdAt": "2025-10-30T11:49:48Z",
+      "category": "工具",
+      "summary": "hindsight：Hindsight: Agent Memory That Learns",
+      "opportunity": "星标增量为 984（1.3%）。涉及 llm。若客户正在找可落地的工具，可以把 hindsightai/hindsight 放进候选，先核对协议、最近提交和维护者是否还在回应问题。"
+    },
+    {
+      "rank": 14,
+      "fullName": "firecrawl/firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "language": "TypeScript",
+      "topics": [
+        "ai",
+        "llm"
+      ],
+      "stars": 227618,
+      "delta": 906,
+      "growthPercent": 0.3996259571615089,
+      "deltaSource": "snapshot",
+      "createdAt": "2024-04-15T21:02:29Z",
+      "category": "库",
+      "summary": "firecrawl：Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "opportunity": "星标增量为 906（0.4%）。涉及 ai、llm。若客户正在找可落地的库，可以把 firecrawl/firecrawl 放进候选，先核对协议、最近提交和维护者是否还在回应问题。"
+    },
+    {
+      "rank": 15,
+      "fullName": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "topics": [
+        "ai",
+        "llm"
+      ],
+      "stars": 33389,
+      "delta": 882,
+      "growthPercent": 2.7132617590057526,
+      "deltaSource": "snapshot",
+      "createdAt": "2025-06-06T12:55:02Z",
+      "category": "工具",
+      "summary": "Decepticon：Autonomous Hacking Agent for Red Team",
+      "opportunity": "星标增量为 882（2.7%）。涉及 ai、llm。若客户正在找可落地的工具，可以把 BitterSecurity/Decepticon 放进候选，先核对协议、最近提交和维护者是否还在回应问题。"
+    },
+    {
+      "rank": 16,
+      "fullName": "indahcajames65/wan-video-cost-comparison",
+      "url": "https://github.com/indahcajames65/wan-video-cost-comparison",
+      "description": "Explore AI video tools and reviews at https://aicompanionexplorer.com . Compare Wan 2.2 text-to-video and image-to-video runs by cost per usable second. ",
+      "language": "HTML",
+      "topics": [],
+      "stars": 863,
+      "delta": 863,
+      "growthPercent": null,
+      "deltaSource": "created-window",
+      "createdAt": "2026-12-31T20:44:38Z",
+      "category": "工具",
+      "summary": "wan-video-cost-comparison：Explore AI video tools and reviews at https://aicompanionexplorer.com . Compare Wan 2.2 text-to-video and image-to-video runs by cost per usable second. ",
+      "opportunity": "星标增量为 863。若客户正在找可落地的工具，可以把 indahcajames65/wan-video-cost-comparison 放进候选，先核对协议、最近提交和维护者是否还在回应问题。"
+    },
+    {
+      "rank": 17,
+      "fullName": "opendatalab/MinerU",
+      "url": "https://github.com/opendatalab/MinerU",
+      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "language": "Python",
+      "topics": [
+        "llm"
+      ],
+      "stars": 90785,
+      "delta": 731,
+      "growthPercent": 0.811735181113554,
+      "deltaSource": "snapshot",
+      "createdAt": "2024-02-29T08:52:34Z",
+      "category": "文档",
+      "summary": "MinerU：Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "opportunity": "星标增量为 731（0.8%）。涉及 llm。若客户正在找可落地的文档，可以把 opendatalab/MinerU 放进候选，先核对协议、最近提交和维护者是否还在回应问题。"
+    },
+    {
+      "rank": 18,
+      "fullName": "cursor/plugins",
+      "url": "https://github.com/cursor/plugins",
+      "description": "Cursor plugin specification and official plugins",
+      "language": "TypeScript",
+      "topics": [],
+      "stars": 34065,
+      "delta": 717,
+      "growthPercent": 2.15005397625045,
+      "deltaSource": "snapshot",
+      "createdAt": "2026-01-23T01:57:42Z",
+      "category": "插件",
+      "summary": "plugins：Cursor plugin specification and official plugins",
+      "opportunity": "星标增量为 717（2.2%）。若客户正在找可落地的插件，可以把 cursor/plugins 放进候选，先核对协议、最近提交和维护者是否还在回应问题。"
+    },
+    {
+      "rank": 19,
+      "fullName": "tiann/iDroid",
+      "url": "https://github.com/tiann/iDroid",
+      "description": "Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.",
+      "language": "C++",
+      "topics": [],
+      "stars": 25104,
+      "delta": 686,
+      "growthPercent": 2.809402899500369,
+      "deltaSource": "snapshot",
+      "createdAt": "2026-12-09T12:52:57Z",
+      "category": "应用",
+      "summary": "iDroid：Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.",
+      "opportunity": "星标增量为 686（2.8%）。若客户正在找可落地的应用，可以把 tiann/iDroid 放进候选，先核对协议、最近提交和维护者是否还在回应问题。"
+    },
+    {
+      "rank": 20,
+      "fullName": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "language": "Python",
+      "topics": [],
+      "stars": 177525,
+      "delta": 626,
+      "growthPercent": 0.35387424462546424,
+      "deltaSource": "snapshot",
+      "createdAt": "2025-11-30T11:36:31Z",
+      "category": "应用",
+      "summary": "ui-ux-pro-max-skill：An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "opportunity": "星标增量为 626（0.4%）。若客户正在找可落地的应用，可以把 nextlevelbuilder/ui-ux-pro-max-skill 放进候选，先核对协议、最近提交和维护者是否还在回应问题。"
+    },
+    {
+      "rank": 21,
+      "fullName": "DavidBellamy/claude-sift-beacon-evidence",
+      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "description": null,
+      "language": null,
+      "topics": [],
+      "stars": 541,
+      "delta": 541,
+      "growthPercent": null,
+      "deltaSource": "created-window",
+      "createdAt": "2026-12-31T04:38:19Z",
+      "category": "工具",
+      "summary": "DavidBellamy/claude-sift-beacon-evidence 没有简介。当前归类为工具。",
+      "opportunity": "星标增量为 541。若客户正在找可落地的工具，可以把 DavidBellamy/claude-sift-beacon-evidence 放进候选，先核对协议、最近提交和维护者是否还在回应问题。"
+    },
+    {
+      "rank": 22,
+      "fullName": "heygen-com/hyperframes",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "description": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
+      "language": "TypeScript",
+      "topics": [
+        "ai"
+      ],
+      "stars": 117766,
+      "delta": 509,
+      "growthPercent": 0.43408922281825396,
+      "deltaSource": "snapshot",
+      "createdAt": "2026-03-10T01:51:06Z",
+      "category": "应用",
+      "summary": "hyperframes：Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
+      "opportunity": "星标增量为 509（0.4%）。涉及 ai。若客户正在找可落地的应用，可以把 heygen-com/hyperframes 放进候选，先核对协议、最近提交和维护者是否还在回应问题。"
+    },
+    {
+      "rank": 23,
+      "fullName": "DietrichGebert/ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "language": "JavaScript",
+      "topics": [
+        "llm"
+      ],
+      "stars": 223385,
+      "delta": 507,
+      "growthPercent": 0.22747871032582848,
+      "deltaSource": "snapshot",
+      "createdAt": "2026-06-12T00:52:37Z",
+      "category": "插件",
+      "summary": "ponytail：Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "opportunity": "星标增量为 507（0.2%）。涉及 llm。若客户正在找可落地的插件，可以把 DietrichGebert/ponytail 放进候选，先核对协议、最近提交和维护者是否还在回应问题。"
+    },
+    {
+      "rank": 24,
+      "fullName": "Leonxlnx/cinetic",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "language": "TypeScript",
+      "topics": [
+        "llm"
+      ],
+      "stars": 17069,
+      "delta": 503,
+      "growthPercent": 3.0363394905227574,
+      "deltaSource": "snapshot",
+      "createdAt": "2026-09-28T22:57:22Z",
+      "category": "工具",
+      "summary": "cinetic：Cinematic launch films and motion design from code, directed by your coding agent.",
+      "opportunity": "星标增量为 503（3.0%）。涉及 llm。若客户正在找可落地的工具，可以把 Leonxlnx/cinetic 放进候选，先核对协议、最近提交和维护者是否还在回应问题。"
+    },
+    {
+      "rank": 25,
+      "fullName": "Zefan-Cai/LastKV",
+      "url": "https://github.com/Zefan-Cai/LastKV",
+      "description": null,
+      "language": "Python",
+      "topics": [],
+      "stars": 812,
+      "delta": 496,
+      "growthPercent": 156.96202531645568,
+      "deltaSource": "snapshot",
+      "createdAt": "2026-12-30T04:50:30Z",
+      "category": "工具",
+      "summary": "Zefan-Cai/LastKV 没有简介。当前归类为工具。",
+      "opportunity": "星标增量为 496（157.0%）。若客户正在找可落地的工具，可以把 Zefan-Cai/LastKV 放进候选，先核对协议、最近提交和维护者是否还在回应问题。"
+    }
+  ]
+}
